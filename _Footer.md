@@ -1,1 +1,1 @@
-[packtpub.com](https://www.packtpub.com - [github-test](https://github.com/buitt/github-test/)
+[packtpub](https://www.packtpub.com) - [github-test](https://github.com/buitt/github-test/)
